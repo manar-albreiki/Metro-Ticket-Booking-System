@@ -1,4 +1,6 @@
 ﻿using Metro_Ticket_Booking_System.Data;
+using Microsoft.EntityFrameworkCore;
+
 
 namespace Metro_Ticket_Booking_System
 {
@@ -137,8 +139,19 @@ namespace Metro_Ticket_Booking_System
                         $"Price: {t.Price}  " 
                           );
             }
-
-
+            Console.WriteLine("==Load Related Data==");
+            var result = db.Tickets
+                        .Include(x => x.Trains).Include(x => x.Stations)
+                        .ToList();
+            foreach (var t in result)
+            {
+                Console.WriteLine(
+                    $"Passenger: {t.PassengerName} | " +
+                    $"Train: {t.Trains.Number} | " +
+                    $"Station: {t.Stations.Name} | " +
+                    $"Price: {t.Price}"
+                );
+            }
         }
     }
 }
