@@ -3,8 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\user\\OneDrive\\Desktop\\BackEnd\\Metro Ticket Booking System\\solution02\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7DCF2C9B-374E-4E1B-BD71-A0188AD551E5}|Metro Ticket Booking System\\Metro Ticket Booking System.csproj|c:\\users\\user\\onedrive\\desktop\\backend\\metro ticket booking system\\solution02\\metro ticket booking system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7DCF2C9B-374E-4E1B-BD71-A0188AD551E5}|Metro Ticket Booking System\\Metro Ticket Booking System.csproj|solutionrelative:metro ticket booking system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B057ED17-2336-B1C4-62A0-2FA627AC150B}|Metro Ticket Booking System\\Metro Ticket Booking System.csproj|c:\\users\\user\\onedrive\\desktop\\backend\\metro ticket booking system\\solution02\\metro ticket booking system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B057ED17-2336-B1C4-62A0-2FA627AC150B}|Metro Ticket Booking System\\Metro Ticket Booking System.csproj|solutionrelative:metro ticket booking system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B057ED17-2336-B1C4-62A0-2FA627AC150B}|Metro Ticket Booking System\\Metro Ticket Booking System.csproj|c:\\users\\user\\onedrive\\desktop\\backend\\metro ticket booking system\\solution02\\metro ticket booking system\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B057ED17-2336-B1C4-62A0-2FA627AC150B}|Metro Ticket Booking System\\Metro Ticket Booking System.csproj|solutionrelative:metro ticket booking system\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B057ED17-2336-B1C4-62A0-2FA627AC150B}|Metro Ticket Booking System\\Metro Ticket Booking System.csproj|c:\\users\\user\\onedrive\\desktop\\backend\\metro ticket booking system\\solution02\\metro ticket booking system\\train.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B057ED17-2336-B1C4-62A0-2FA627AC150B}|Metro Ticket Booking System\\Metro Ticket Booking System.csproj|solutionrelative:metro ticket booking system\\train.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B057ED17-2336-B1C4-62A0-2FA627AC150B}|Metro Ticket Booking System\\Metro Ticket Booking System.csproj|c:\\users\\user\\onedrive\\desktop\\backend\\metro ticket booking system\\solution02\\metro ticket booking system\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B057ED17-2336-B1C4-62A0-2FA627AC150B}|Metro Ticket Booking System\\Metro Ticket Booking System.csproj|solutionrelative:metro ticket booking system\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B057ED17-2336-B1C4-62A0-2FA627AC150B}|Metro Ticket Booking System\\Metro Ticket Booking System.csproj|c:\\users\\user\\onedrive\\desktop\\backend\\metro ticket booking system\\solution02\\metro ticket booking system\\station.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B057ED17-2336-B1C4-62A0-2FA627AC150B}|Metro Ticket Booking System\\Metro Ticket Booking System.csproj|solutionrelative:metro ticket booking system\\station.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,17 +30,68 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\BackEnd\\Metro Ticket Booking System\\solution02\\Metro Ticket Booking System\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Metro Ticket Booking System\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\BackEnd\\Metro Ticket Booking System\\solution02\\Metro Ticket Booking System\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Metro Ticket Booking System\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T07:17:53.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\BackEnd\\Metro Ticket Booking System\\solution02\\Metro Ticket Booking System\\Ticket.cs",
+              "RelativeDocumentMoniker": "Metro Ticket Booking System\\Ticket.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\BackEnd\\Metro Ticket Booking System\\solution02\\Metro Ticket Booking System\\Ticket.cs",
+              "RelativeToolTip": "Metro Ticket Booking System\\Ticket.cs",
+              "ViewState": "AgIAAAkAAACgr9Wzk8crwAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T07:03:06.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Train.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\BackEnd\\Metro Ticket Booking System\\solution02\\Metro Ticket Booking System\\Train.cs",
+              "RelativeDocumentMoniker": "Metro Ticket Booking System\\Train.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\BackEnd\\Metro Ticket Booking System\\solution02\\Metro Ticket Booking System\\Train.cs",
+              "RelativeToolTip": "Metro Ticket Booking System\\Train.cs",
+              "ViewState": "AgIAAAcAAADwfuQ0p+0dwA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T07:01:24.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Station.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\BackEnd\\Metro Ticket Booking System\\solution02\\Metro Ticket Booking System\\Station.cs",
+              "RelativeDocumentMoniker": "Metro Ticket Booking System\\Station.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\BackEnd\\Metro Ticket Booking System\\solution02\\Metro Ticket Booking System\\Station.cs",
+              "RelativeToolTip": "Metro Ticket Booking System\\Station.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T06:43:39.038Z"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\BackEnd\\Metro Ticket Booking System\\solution02\\Metro Ticket Booking System\\Program.cs",
               "RelativeDocumentMoniker": "Metro Ticket Booking System\\Program.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\BackEnd\\Metro Ticket Booking System\\solution02\\Metro Ticket Booking System\\Program.cs",
-              "RelativeToolTip": "Metro Ticket Booking System\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\BackEnd\\Metro Ticket Booking System\\solution02\\Metro Ticket Booking System\\Program.cs*",
+              "RelativeToolTip": "Metro Ticket Booking System\\Program.cs*",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAAIgAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-24T06:38:29.281Z",
               "EditorCaption": ""
